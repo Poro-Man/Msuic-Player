@@ -1,0 +1,25 @@
+{
+  "name": "music-player",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "icons": "node tools/generate-icons.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mime": "^4.0.4",
+    "music-metadata": "^10.6.1",
+    "node-id3": "^0.2.9",
+    "serve-static": "^1.15.0",
+    "sharp": "^0.34.3"
+  },
+  "optionalDependencies": {
+    "fluent-ffmpeg": "^2.1.2"
+  }
+}

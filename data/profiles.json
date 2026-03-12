@@ -1,0 +1,25 @@
+{
+  "profiles": {
+    "Jean Test": {
+      "recent": [],
+      "playlists": [
+        {
+          "id": "axbbfsyj",
+          "name": "Test 1",
+          "items": [
+            {
+              "path": "'Dépression' Sad Chill Trap-Rap Beat with female Hook 4p.mp3",
+              "title": "'Dépression' Sad Chill Trap-Rap Beat with female Hook 144p",
+              "artist": "Music — Spotify"
+            },
+            {
+              "path": "A Little Messed Up.mp3",
+              "title": "A Little Messed Up",
+              "artist": "june — A Little Messed Up"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

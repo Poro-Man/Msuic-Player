@@ -1,0 +1,35 @@
+{
+  "sessions": {
+    "6a43745be50865442d5dbee41979a2ed7e134c1b57861af47b18109a1b5cbbf5": {
+      "username": "jean",
+      "displayName": "Jean",
+      "createdAt": 1773215296356,
+      "expiresAt": 1775807296356
+    },
+    "fa1b0bb4a44789883e22bff44f0cee1a822082af811758829cd3691eea9c8fc8": {
+      "username": "jean",
+      "displayName": "Jean",
+      "createdAt": 1773217506721,
+      "expiresAt": 1775809506721
+    },
+    "658eace02a2f70ea7a24bf0abbb6068eb07c7bda32fad1fd707e8a7b769e291f": {
+      "username": "jean",
+      "displayName": "Jean",
+      "createdAt": 1773217854843,
+      "expiresAt": 1775809854843
+    },
+    "f7b92d3981b4f536fe36f817da4a984bc9428b349fb98237cc32d78e63e00c1e": {
+      "username": "jean",
+      "displayName": "Jean",
+      "createdAt": 1773219023905,
+      "expiresAt": 1775811023905
+    },
+    "218cc7ec07b7c8906843ed4cfd99219cf7d30eb1f520ada1d78757ba668e0a37": {
+      "username": "jean",
+      "displayName": "Jean",
+      "isAdmin": true,
+      "createdAt": 1773245592772,
+      "expiresAt": 1775837592772
+    }
+  }
+}

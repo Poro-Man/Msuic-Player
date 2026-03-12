@@ -1,0 +1,11 @@
+{
+  "users": {
+    "jean": {
+      "hash": "ce3eb99c300117765ed42a34b8d46de521702c22e31f6874e2d9d3acf72c47c86b9690fe463ca73da86be6b311528e96b77f7c0e80136eceebc6c2ac4c6ea453",
+      "salt": "59ea59066df4812eb6bb46a2ac77ad390d0c65f3fce8e60b13409675141cd52f",
+      "createdAt": 1773215296257,
+      "displayName": "Jean",
+      "isAdmin": true
+    }
+  }
+}
